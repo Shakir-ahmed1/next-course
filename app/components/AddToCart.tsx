@@ -3,7 +3,7 @@ import React from 'react'
 
 const AddToCart = () => {
     return (
-        <div><button onClick={() => console.log("adding to cart")}>Add to cart</button></div>
+        <div><button className="btn btn-primary" onClick={() => console.log("adding to cart")}>Add to cart</button></div>
     )
 }
 
